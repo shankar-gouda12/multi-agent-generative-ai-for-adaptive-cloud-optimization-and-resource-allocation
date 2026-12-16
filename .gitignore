@@ -1,0 +1,20 @@
+# Environments & Secrets
+.env
+*.env.local
+observe-x/.env
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+
+# Node / Frontend
+node_modules/
+dist/
